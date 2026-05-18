@@ -1,0 +1,7 @@
+{
+  "name": "ebasket-sniper-v18-dark-basket-real",
+  "private": true,
+  "scripts": {
+    "build": "echo ready"
+  }
+}
